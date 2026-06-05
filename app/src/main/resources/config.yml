@@ -1,0 +1,16 @@
+# FuryAntiElytra Configuration
+
+# Global toggle to enable/disable the plugin
+enabled: true
+
+# Whether to respect the bypass permission (furyantielytra.bypass)
+use-bypass-permission: true
+
+# Message sent to the player when their Elytra flight is canceled.
+# You can use standard color codes (e.g. &c) or leave it empty to send no message.
+deny-message: "&c[FuryAntiElytra] The use of Elytra is disabled in this world!"
+
+# List of world names where Elytra flight is forbidden.
+# Case-sensitive. If a world is listed here and the plugin is enabled, players cannot fly.
+blocked-worlds:
+  - world

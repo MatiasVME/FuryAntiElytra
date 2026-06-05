@@ -1,0 +1,13 @@
+name: FuryAntiElytra
+version: '1.0.0'
+main: furyantielytra.FuryAntiElytra
+api-version: '1.21'
+description: A Paper plugin to restrict or disable Elytra flight.
+authors: [ MatiasVme ]
+permissions:
+  furyantielytra.admin:
+    description: Allows reloading and checking status of FuryAntiElytra.
+    default: op
+  furyantielytra.bypass:
+    description: Allows bypassing Elytra flight restrictions.
+    default: false
